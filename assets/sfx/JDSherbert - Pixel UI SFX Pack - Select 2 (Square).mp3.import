@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dai1byrih4f7o"
+path="res://.godot/imported/JDSherbert - Pixel UI SFX Pack - Select 2 (Square).mp3-34b55bf5092a7d5f6b47e248fea79679.mp3str"
+
+[deps]
+
+source_file="res://assets/sfx/JDSherbert - Pixel UI SFX Pack - Select 2 (Square).mp3"
+dest_files=["res://.godot/imported/JDSherbert - Pixel UI SFX Pack - Select 2 (Square).mp3-34b55bf5092a7d5f6b47e248fea79679.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -16,6 +16,14 @@ config/features=PackedStringArray("4.7", "GL Compatibility")
 boot_splash/image="uid://ds35f25lvjct"
 config/icon="uid://qsae45tqthfq"
 
+[audio]
+
+buses/default_bus_layout="uid://c1gowys32oxka"
+
+[autoload]
+
+AudioManager="*uid://uvoqavj38ojw"
+
 [display]
 
 window/size/viewport_width=320

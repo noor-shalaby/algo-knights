@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://612vrfa463o2"
+path="res://.godot/imported/JDSherbert - Pixel UI SFX Pack - Error 1 (Square).mp3-f749e9f13d1cf4a7cf9f1d8e4616d266.mp3str"
+
+[deps]
+
+source_file="res://assets/sfx/JDSherbert - Pixel UI SFX Pack - Error 1 (Square).mp3"
+dest_files=["res://.godot/imported/JDSherbert - Pixel UI SFX Pack - Error 1 (Square).mp3-f749e9f13d1cf4a7cf9f1d8e4616d266.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

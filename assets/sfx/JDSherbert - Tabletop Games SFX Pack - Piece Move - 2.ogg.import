@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://c3bu8n1pbkd45"
+path="res://.godot/imported/JDSherbert - Tabletop Games SFX Pack - Piece Move - 2.ogg-298eff4a9e5f38024a6e0db78e9c049c.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sfx/JDSherbert - Tabletop Games SFX Pack - Piece Move - 2.ogg"
+dest_files=["res://.godot/imported/JDSherbert - Tabletop Games SFX Pack - Piece Move - 2.ogg-298eff4a9e5f38024a6e0db78e9c049c.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

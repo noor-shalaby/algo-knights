@@ -1,19 +1,30 @@
 # AlgoKnights
-Tactical turn-based strategy game utilizing multiple algorithms covered in the course of Artificial Intelligence in year 3 of Computer Science at the FCI TU.
-<br><br>
-We've no idea what the prizes for top 5 might be but we're aiming for top 1 anyway.
 
----
+A pixel-art tactical strategy game built in Godot 4 centered on algorithms, pathfinding, and calculated decision-making.
 
-## Algorithms & What Each Is Used For
+## Play the Game
 
-- **Constraint Satisfaction Problem (CSP) Generation**
-  - **Used for:** Building playable, balanced maps under layout constraints and presets from a seed so terrain and chokepoints stay fair and replayable.
-- **AI Pathfinding (A\* Search, Uniform Cost Search, and Greedy Best-First Search)**
-  - **A\* Search:** Used for AI pathfinding to find optimal paths across varied terrain costs while using a heuristic to head toward the target—balancing path cost and goal distance, with full search steps exposed for visualization.
-  - **Uniform Cost Search (UCS):** Used for AI pathfinding to find the lowest-cost path purely by accumulated movement cost (ignoring goal heuristics), making it useful for comparing cost-only expansion against A\* and Greedy.
-  - **Greedy Best-First Search:** Used for AI pathfinding to race toward the goal using only the heuristic estimate, trading guaranteed optimality for aggressive goal-directed expansion so you can see how shortcuts vs. terrain costs play out.
-- **Minimax Search**
-  - **Used for:** Choosing the AI's tactical moves and attacks by looking ahead across possible future turns and evaluating board states to maximize its own advantage while anticipating player responses.
-- **Alpha-Beta Pruning**
-  - **Used for:** Speeding up Minimax at deeper search depths by skipping branches that cannot beat an already-found option, giving the exact same decision faster with live node, leaf, and pruned counts.
+Play directly on itch.io without setting up the source code:
+**[Play AlgoKnights on itch.io](https://noor-shalaby.itch.io/algoknights)**
+
+## Installing Godot
+
+Godot is self-contained and does not require a traditional installer:
+
+1. Download **Godot Engine 4.x** (Standard / GDScript edition) for your OS from [godotengine.org/download](https://godotengine.org/download/).
+2. Extract the downloaded archive.
+3. Run the extracted Godot executable (`Godot_v4...`).
+   - *(Optional)* Add the executable to your system `PATH` (or symlink it on Linux/macOS) if you want to launch it from the terminal as `godot`.
+
+## Running the Project from Source
+
+### Using the Godot Editor
+1. Clone or download this repository.
+2. Open the **Godot Project Manager** and click **Import** (or **Scan**).
+3. Select the `project.godot` file inside the project folder and click **Run** (`F5`).
+
+### Using the Command Line
+From the project root directory:
+
+```bash
+godot --path .

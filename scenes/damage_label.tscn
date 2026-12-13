@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://kij2cd4o3pab"]
 
 [ext_resource type="FontFile" uid="uid://bke4exjd6rvvj" path="res://assets/fonts/Kenney Mini.ttf" id="1_ovn2n"]
-[ext_resource type="Script" uid="uid://cmgf2urn07saj" path="res://scripts/damage_label.gd" id="2_deb5q"]
+[ext_resource type="Script" uid="uid://cmgf2urn07saj" path="res://scripts/ui/damage_label.gd" id="2_deb5q"]
 
 [node name="DamageLabel" type="Label" unique_id=79967135]
 offset_right = 40.0

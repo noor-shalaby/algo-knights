@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://b0mskyxtql82c" path="res://assets/tiles/FullTileset.png" id="2_jyhfs"]
 [ext_resource type="Shader" uid="uid://cks23xxwk1gun" path="res://shaders/water_ripple.gdshader" id="2_tbgi4"]
 [ext_resource type="FontFile" uid="uid://bke4exjd6rvvj" path="res://assets/fonts/Kenney Mini.ttf" id="3_jyhfs"]
+[ext_resource type="Script" uid="uid://bftpta7bhi02o" path="res://scripts/ui/button.gd" id="6_tefeu"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_jyhfs"]
 shader = ExtResource("2_tbgi4")
@@ -353,6 +354,7 @@ layout_mode = 2
 size_flags_horizontal = 3
 theme_override_font_sizes/font_size = 8
 text = "End Turn"
+script = ExtResource("6_tefeu")
 
 [node name="BarLeft" type="VBoxContainer" parent="CanvasLayer/HUD/MarginContainer" unique_id=1885563429]
 custom_minimum_size = Vector2(78, 0)

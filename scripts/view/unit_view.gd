@@ -185,6 +185,7 @@ func play_attack() -> void:
 	if not is_instance_valid(self) or is_dying or anim_sprite == null:
 		return
 	if anim_sprite.sprite_frames != null and anim_sprite.sprite_frames.has_animation("attack"):
+		AudioManager.play_sfx("sword_clash")
 		anim_sprite.play("attack")
 		await anim_sprite.animation_finished
 		if not is_instance_valid(self):

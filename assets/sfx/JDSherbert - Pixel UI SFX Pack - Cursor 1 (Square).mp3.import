@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dkjwn6hqh0edl"
+path="res://.godot/imported/JDSherbert - Pixel UI SFX Pack - Cursor 1 (Square).mp3-3d057c034f994253ee2b48551c0ca57b.mp3str"
+
+[deps]
+
+source_file="res://assets/sfx/JDSherbert - Pixel UI SFX Pack - Cursor 1 (Square).mp3"
+dest_files=["res://.godot/imported/JDSherbert - Pixel UI SFX Pack - Cursor 1 (Square).mp3-3d057c034f994253ee2b48551c0ca57b.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
