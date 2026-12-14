@@ -149,7 +149,9 @@ func play_hit_impact(strength: float = 1.5, duration: float = 0.14) -> void:
 	if not is_instance_valid(self) or anim_sprite == null:
 		return
 	anim_sprite.position = Vector2.ZERO
-
+	
+	AudioManager.play_sfx(&"unit_pain", 0.08, 1.0)
+	
 	var tween := create_tween()
 	tween.set_parallel(true)
 
@@ -223,6 +225,7 @@ func play_disintegrate(duration: float = 0.2) -> void:
 func play_die() -> void:
 	if not is_instance_valid(self) or is_dying:
 		return
+	AudioManager.play_sfx(&"unit_death", 0.06, 0.95)
 	is_dying = true
 	_is_active_unit = false
 	queue_redraw()

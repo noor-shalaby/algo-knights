@@ -10,9 +10,12 @@ var _playback: AudioStreamGeneratorPlayback
 
 # Preload or assign your external SFX here as you add them
 var sfx_library: Dictionary[StringName, AudioStream] = {
-	# &"boot_chime": preload("res://assets/audio/sfx/boot_chime.ogg"),
-	&"sword_clash": preload("uid://18wyk1j1fl6a"),
+	&"match_start": preload("uid://cpo5sya5lcc0h"),
+	&"sword_clash": preload("uid://bbu8cohtnectc"),
 	# &"shield_block": preload("res://assets/audio/sfx/shield_block.ogg"),
+	&"unit_pain": preload("uid://q7ayavj208xg"),
+	&"unit_death": preload("uid://bv05v3wa7ddtx"),
+	&"victory": preload("uid://xvf1h3hgqeko"),
 	# &"step": preload("res://assets/audio/sfx/step.ogg"),
 	&"ui_select": preload("uid://cbwib2bjqsciv")
 }

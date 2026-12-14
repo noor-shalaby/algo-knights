@@ -57,6 +57,7 @@ func _pick_seeded_tile(tiles: Array[Vector2i], rng: RandomNumberGenerator) -> Ve
 	return tiles[rng.randi_range(0, tiles.size() - 1)]
 
 func render_terrain(state: BoardState, map_seed: int = 0) -> void:
+	AudioManager.play_sfx(&"match_start", 0.02)
 	terrain_layer.clear()
 	wall_layer.clear()
 

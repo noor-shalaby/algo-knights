@@ -270,6 +270,8 @@ func _check_match_end() -> bool:
 	if match_over_label != null:
 		var winner: int = GameRules.get_winner(state)
 		match_over_label.text = "Player Wins!" if winner == 0 else ("AI Wins!" if winner == 1 else "Draw!")
+		if winner == 0:
+			AudioManager.play_sfx(&"victory", 0.0)
 	if match_over_panel != null:
 		match_over_panel.visible = true
 	return true
