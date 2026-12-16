@@ -272,6 +272,8 @@ func _check_match_end() -> bool:
 		match_over_label.text = "Player Wins!" if winner == 0 else ("AI Wins!" if winner == 1 else "Draw!")
 		if winner == 0:
 			AudioManager.play_sfx(&"victory", 0.0)
+		else:
+			AudioManager.play_sfx(&"defeat", 0.0)
 	if match_over_panel != null:
 		match_over_panel.visible = true
 	return true
@@ -405,7 +407,8 @@ func _show_unit_options(unit: Dictionary) -> void:
 				attacks.append(target_pos)
 		elif not moves.has(act["move_to"]):
 			moves.append(act["move_to"])
-
+	
+	AudioManager.play_sfx(&"unit_select", 0.04, 1.0)
 	board_view.highlight_moves(moves)
 	board_view.highlight_attacks(attacks)
 

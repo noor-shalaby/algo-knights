@@ -12,18 +12,21 @@ var _playback: AudioStreamGeneratorPlayback
 var sfx_library: Dictionary[StringName, AudioStream] = {
 	&"match_start": preload("uid://cpo5sya5lcc0h"),
 	&"sword_clash": preload("uid://bbu8cohtnectc"),
-	# &"shield_block": preload("res://assets/audio/sfx/shield_block.ogg"),
 	&"unit_pain": preload("uid://q7ayavj208xg"),
 	&"unit_death": preload("uid://bv05v3wa7ddtx"),
 	&"victory": preload("uid://xvf1h3hgqeko"),
+	&"defeat": preload("uid://biy1bfyc24ag2"),
 	# &"step": preload("res://assets/audio/sfx/step.ogg"),
-	&"ui_select": preload("uid://cbwib2bjqsciv")
+	&"unit_select": preload("uid://b62pp848nx83i"),
+	&"ui_select": preload("uid://30sgiqitimae")
 }
 
 
 func _ready() -> void:
 	_setup_pool()
 	_setup_procedural_synth()
+	get_tree().node_added.connect(_on_node_added)
+	_scan_existing_nodes(get_tree().root)
 
 
 func _setup_pool() -> void:
@@ -46,6 +49,45 @@ func _setup_procedural_synth() -> void:
 	add_child(_proc_player)
 	_proc_player.play()
 	_playback = _proc_player.get_stream_playback() as AudioStreamGeneratorPlayback
+
+
+func _scan_existing_nodes(node: Node) -> void:
+	_connect_ui_node(node)
+	for child: Node in node.get_children():
+		_scan_existing_nodes(child)
+
+
+func _on_node_added(node: Node) -> void:
+	_connect_ui_node(node)
+
+
+func _connect_ui_node(node: Node) -> void:
+	# Covers Button, TextureButton, CheckButton, CheckBox, OptionButton, and MenuButton
+	if node is BaseButton:
+		var btn := node as BaseButton
+		if not btn.pressed.is_connected(_on_ui_click):
+			btn.pressed.connect(_on_ui_click)
+
+	# Covers selecting an item inside an OptionButton dropdown
+	if node is OptionButton:
+		var opt := node as OptionButton
+		if not opt.item_selected.is_connected(_on_ui_click):
+			opt.item_selected.connect(_on_ui_click.unbind(1))
+
+	# Covers MenuButton popups and standalone PopupMenu dropdowns
+	if node is MenuButton:
+		var menu_btn := node as MenuButton
+		var popup: PopupMenu = menu_btn.get_popup()
+		if popup != null and not popup.id_pressed.is_connected(_on_ui_click):
+			popup.id_pressed.connect(_on_ui_click.unbind(1))
+	elif node is PopupMenu:
+		var popup_menu := node as PopupMenu
+		if not popup_menu.id_pressed.is_connected(_on_ui_click):
+			popup_menu.id_pressed.connect(_on_ui_click.unbind(1))
+
+
+func _on_ui_click() -> void:
+	play_sfx(&"ui_select", 0.03, 1.0)
 
 
 ## Play a loaded .ogg/.wav sound with optional pitch randomization
